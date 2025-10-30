@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Register</h2>
+        <form>
+            <div class="form-group">
+                <label>Nama Depan</label>
+                <input type="text" id="namaDepan">
+            </div>
+
+            <div class="form-group">
+                <label>Nama Belakang</label>
+                <input type="text" id="namaBelakang">
+            </div>
+
+            <button type="button" onclick="tampilkanNama()">Register</button>
+        </form>
+    </div>
+
+    <script>
+        function tampilkanNama() {
+            var namaDepan = document.getElementById('namaDepan').value;
+            var namaBelakang = document.getElementById('namaBelakang').value;
+            
+            console.log('Nama Lengkap : ' + namaDepan + ' ' + namaBelakang);
+
+            alert('Nama Lengkap : ' + namaDepan + ' ' + namaBelakang);
+        }
+    </script>
+    </div>
+</body>
+</html>
